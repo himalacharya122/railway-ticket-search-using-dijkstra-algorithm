@@ -1,0 +1,7 @@
+Journey Details (COST optimized)
+
+Route: London -> Stratford -> Chelmsford -> Colchester -> IPSWICH -> Stowmarket -> Diss
+
+Total Cost: £58.00 (Optimized)
+Total Time: 93.0 Minutes
+Total Stations: 7
